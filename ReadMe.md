@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Nikolai Pedersen<br>💻 Developer, 24 years old<br>🚀 Tech Stack<br>     🧠 C++ (preferred)<br>     ⚙️ C<br>     📱 React Native (preferred)<br>     🌐 HTML & CSS<br>     🏗️ .NET<br>🛠️ Currently working on improving my app development<br>🤝 Interested in working on C++ or React Native projects.<br>🎯 Hobbies<br>     🎮 Video games<br>     🏐 Volleyball<br>📫 Contact: Nikolai.polsen@gmail.com
+👋 Hi, I’m Nikolai Pedersen<br>💻 Developer, 24 years old<br>🛠️ Currently working on improving my app development<br>🤝 Interested in working on C++ or React Native projects.<br>📫 Contact: Nikolai.polsen@gmail.com
 
 
 ## 🌐 Socials:
